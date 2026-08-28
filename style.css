@@ -1,0 +1,40 @@
+h1 {
+    text-align: center;
+    color: white;
+}
+
+fieldset {
+    border-radius: 25px;
+    padding: 50px;
+    text-align: center;
+    background-color: white;
+}
+
+div {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin: 300px;
+}
+
+body {
+    background-color: rgb(57, 82, 105);
+}
+
+button {
+    border-radius: 10px;
+}
+
+button:hover{
+    background-color: lightgreen;
+}
+
+input {
+    border-radius: 10px;
+    background-color: lightgrey;
+}
+
+input:hover{
+    background-color: white;
+}

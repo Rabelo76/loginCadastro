@@ -1,0 +1,14 @@
+{
+  "pessoas": [
+    {
+      "id": "1",
+      "nome": "Bruno",
+      "senha": "123"
+    },
+    {
+      "id": "c67e",
+      "nome": "gui",
+      "senha": "456"
+    }
+  ]
+}
